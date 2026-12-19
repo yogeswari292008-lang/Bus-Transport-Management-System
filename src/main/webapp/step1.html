@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Bus Transport - Ticket Booking</title>
+</head>
+
+<body>
+
+    <h1 align="center">BUS TRANSPORT MANAGEMENT SYSTEM</h1>
+
+    <hr>
+
+    <center>
+        <a href="index.html">Home</a> |
+        <a href="login.html">Login</a> |
+        <a href="signup.html">Sign Up</a> |
+        <a href="register.html">Register</a> |
+        <a href="step1.html">Book Ticket</a> |
+        <a href="visit.html">Visit</a>
+    </center>
+
+    <hr>
+
+    <h2 align="center">BUS TICKET BOOKING</h2>
+
+    <center>
+
+        <form action="Step1Servlet" method="post">
+
+            <table cellpadding="10">
+
+                <tr>
+                    <td>Passenger Name:</td>
+                    <td><input type="text" name="name" required></td>
+                </tr>
+
+                <tr>
+                    <td>From:</td>
+                    <td>
+                        <select name="from" required>
+                            <option value="">Select Starting Point</option>
+                            <option value="Chennai">Chennai</option>
+                            <option value="Coimbatore">Coimbatore</option>
+                            <option value="Madurai">Madurai</option>
+                            <option value="Trichy">Trichy</option>
+                            <option value="Salem">Salem</option>
+                        </select>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>To:</td>
+                    <td>
+                        <select name="to" required>
+                            <option value="">Select Destination</option>
+                            <option value="Chennai">Chennai</option>
+                            <option value="Coimbatore">Coimbatore</option>
+                            <option value="Madurai">Madurai</option>
+                            <option value="Trichy">Trichy</option>
+                            <option value="Salem">Salem</option>
+                        </select>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>Journey Date:</td>
+                    <td><input type="date" name="date" required></td>
+                </tr>
+
+                <tr>
+                    <td>Number of Passengers:</td>
+                    <td><input type="number" name="passengers" min="1" required></td>
+                </tr>
+
+                <tr>
+                    <td>Bus Type:</td>
+                    <td>
+                        <select name="busType">
+                            <option value="AC">AC</option>
+                            <option value="Non-AC">Non-AC</option>
+                            <option value="Sleeper">Sleeper</option>
+                        </select>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td colspan="2" align="center">
+                        <input type="submit" value="Book Ticket">
+                    </td>
+                </tr>
+
+            </table>
+
+        </form>
+
+    </center>
+
+    <hr>
+
+    <center>
+        <p>© 2026 Bus Transport Management System</p>
+    </center>
+
+</body>
+</html>
